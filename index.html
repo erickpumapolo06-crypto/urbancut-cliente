@@ -1,0 +1,618 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080808">
+    <meta name="description" content="Reserva tu cita en UrbanCut. Cortes modernos, clásicos y cuidado de barba.">
+    <title>UrbanCut | Barber Studio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/cliente/styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+
+            <a href="/" class="logo">
+                <span class="logo-icon">✂</span>
+                <span class="logo-text">
+                    <strong>URBANCUT</strong>
+                    <small>BARBER STUDIO</small>
+                </span>
+            </a>
+
+            <nav class="navigation">
+                <a href="#inicio" class="active">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#reservar">Reservar</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <a href="#reservar" class="header-whatsapp">
+                <span>◉</span> WhatsApp
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-layout">
+
+        <div class="main-content">
+
+            <!-- HERO -->
+            <section class="hero" id="inicio">
+
+                <div class="hero-content">
+
+                    <div class="hero-label">
+                        BARBERÍA PROFESIONAL
+                        <span></span>
+                    </div>
+
+                    <h1>
+                        TU ESTILO,<br>
+                        NUESTRA<br>
+                        <span>ESPECIALIDAD</span>
+                    </h1>
+
+                    <p>
+                        Cortes modernos, clásicos y<br class="desktop-break">
+                        cuidado de barba.
+                    </p>
+
+                    <a href="#reservar" class="hero-button">
+                        <span>▦</span>
+                        Reservar mi cita
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-overlay"></div>
+
+            </section>
+
+
+            <!-- SERVICIOS -->
+            <section class="services-section" id="servicios">
+
+                <div class="section-heading">
+                    <span></span>
+                    <h2>Nuestros Servicios</h2>
+                    <span></span>
+                </div>
+
+                <p class="section-description">
+                    Elige el servicio que deseas y reserva tu cita en pocos pasos.
+                </p>
+
+                <div class="services-grid">
+
+                    <article class="service-card" data-service="classic">
+                        <div class="service-image service-classic"></div>
+
+                        <div class="service-info">
+                            <h3>Corte clásico</h3>
+                            <p>Corte tradicional, limpio y con estilo.</p>
+
+                            <div class="service-bottom">
+                                <span>◷ 45 min</span>
+                                <strong>S/ 20</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-service="fade">
+                        <div class="service-image service-fade"></div>
+
+                        <div class="service-info">
+                            <h3>Corte degradado (Fade)</h3>
+                            <p>Degradado moderno y personalizado.</p>
+
+                            <div class="service-bottom">
+                                <span>◷ 45 min</span>
+                                <strong>S/ 30</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-service="combo">
+                        <div class="service-image service-combo"></div>
+
+                        <div class="service-info">
+                            <h3>Corte + barba</h3>
+                            <p>Corte completo y diseño de barba.</p>
+
+                            <div class="service-bottom">
+                                <span>◷ 45 min</span>
+                                <strong>S/ 40</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="service-card" data-service="beard">
+                        <div class="service-image service-beard"></div>
+
+                        <div class="service-info">
+                            <h3>Perfilado de barba</h3>
+                            <p>Definición y mantenimiento de tu barba.</p>
+
+                            <div class="service-bottom">
+                                <span>◷ 45 min</span>
+                                <strong>S/ 40</strong>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- COMO RESERVAR -->
+            <section class="how-section">
+
+                <div class="section-heading">
+                    <span></span>
+                    <h2>¿Cómo reservar tu cita?</h2>
+                    <span></span>
+                </div>
+
+                <div class="steps-grid">
+
+                    <div class="step-item">
+                        <div class="step-icon">✂</div>
+                        <span class="step-number">1</span>
+                        <h3>Elige tu servicio</h3>
+                        <p>Selecciona el que deseas.</p>
+                    </div>
+
+                    <div class="step-arrow">›</div>
+
+                    <div class="step-item">
+                        <div class="step-icon">▦</div>
+                        <span class="step-number">2</span>
+                        <h3>Escoge el día</h3>
+                        <p>Elige la fecha disponible.</p>
+                    </div>
+
+                    <div class="step-arrow">›</div>
+
+                    <div class="step-item">
+                        <div class="step-icon">◷</div>
+                        <span class="step-number">3</span>
+                        <h3>Elige una hora</h3>
+                        <p>Selecciona el horario que más te convenga.</p>
+                    </div>
+
+                    <div class="step-arrow">›</div>
+
+                    <div class="step-item">
+                        <div class="step-icon">◉</div>
+                        <span class="step-number">4</span>
+                        <h3>Confirma por WhatsApp</h3>
+                        <p>Nuestro asistente virtual agenda tu cita.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- PANEL DE RESERVA -->
+        <aside class="booking-panel" id="reservar">
+
+            <!-- PASO 1: SERVICIO -->
+            <section class="booking-card">
+
+                <div class="progress">
+                    <span class="progress-step active">1</span>
+                    <i></i>
+                    <span class="progress-step">2</span>
+                    <i></i>
+                    <span class="progress-step">3</span>
+                    <i></i>
+                    <span class="progress-step">4</span>
+                </div>
+
+                <span class="step-label">Servicio</span>
+
+                <h3>Selecciona un servicio</h3>
+
+                <div class="booking-services">
+
+                    <button class="booking-service selected"
+                        data-service="classic"
+                        data-name="Corte clásico"
+                        data-price="20"
+                        data-duration="45">
+
+                        <span class="mini-service-image service-classic"></span>
+
+                        <span class="booking-service-text">
+                            <strong>Corte clásico</strong>
+                            <small>S/ 20 · 45 min</small>
+                        </span>
+
+                        <span class="service-check">✓</span>
+                    </button>
+
+                    <button class="booking-service"
+                        data-service="fade"
+                        data-name="Corte degradado (Fade)"
+                        data-price="30"
+                        data-duration="45">
+
+                        <span class="mini-service-image service-fade"></span>
+
+                        <span class="booking-service-text">
+                            <strong>Corte degradado (Fade)</strong>
+                            <small>S/ 30 · 45 min</small>
+                        </span>
+
+                        <span class="service-check">✓</span>
+                    </button>
+
+                    <button class="booking-service"
+                        data-service="combo"
+                        data-name="Corte + barba"
+                        data-price="40"
+                        data-duration="45">
+
+                        <span class="mini-service-image service-combo"></span>
+
+                        <span class="booking-service-text">
+                            <strong>Corte + barba</strong>
+                            <small>S/ 40 · 45 min</small>
+                        </span>
+
+                        <span class="service-check">✓</span>
+                    </button>
+
+                    <button class="booking-service"
+                        data-service="beard"
+                        data-name="Perfilado de barba"
+                        data-price="40"
+                        data-duration="45">
+
+                        <span class="mini-service-image service-beard"></span>
+
+                        <span class="booking-service-text">
+                            <strong>Perfilado de barba</strong>
+                            <small>S/ 40 · 45 min</small>
+                        </span>
+
+                        <span class="service-check">✓</span>
+                    </button>
+
+                </div>
+
+                <button class="booking-next" data-next="date">
+                    Continuar
+                </button>
+
+            </section>
+
+
+            <!-- PASO 2: FECHA -->
+            <section class="booking-card">
+
+                <div class="progress">
+                    <span class="progress-step completed">✓</span>
+                    <i class="active"></i>
+                    <span class="progress-step active">2</span>
+                    <i></i>
+                    <span class="progress-step">3</span>
+                    <i></i>
+                    <span class="progress-step">4</span>
+                </div>
+
+                <span class="step-label">Fecha</span>
+
+                <div class="calendar-header">
+                    <button id="previousMonth" aria-label="Mes anterior">‹</button>
+                    <h3 id="calendarMonth">Diciembre 2026</h3>
+                    <button id="nextMonth" aria-label="Mes siguiente">›</button>
+                </div>
+
+                <div class="calendar-weekdays">
+                    <span>Lun</span>
+                    <span>Mar</span>
+                    <span>Mié</span>
+                    <span>Jue</span>
+                    <span>Vie</span>
+                    <span>Sáb</span>
+                    <span>Dom</span>
+                </div>
+
+                <div class="calendar-days" id="calendarDays">
+                    <!-- Los días se generan con JavaScript -->
+                </div>
+
+                <button class="booking-next" data-next="time">
+                    Continuar
+                </button>
+
+            </section>
+
+
+            <!-- PASO 3: HORA -->
+            <section class="booking-card">
+
+                <div class="progress">
+                    <span class="progress-step completed">✓</span>
+                    <i class="active"></i>
+                    <span class="progress-step completed">✓</span>
+                    <i class="active"></i>
+                    <span class="progress-step active">3</span>
+                    <i></i>
+                    <span class="progress-step">4</span>
+                </div>
+
+                <span class="step-label">Hora</span>
+
+                <div class="time-grid" id="timeGrid">
+
+                    <button class="time-option">12:00 p. m.</button>
+                    <button class="time-option">12:45 p. m.</button>
+                    <button class="time-option">1:30 p. m.</button>
+                    <button class="time-option">3:00 p. m.</button>
+                    <button class="time-option">3:45 p. m.</button>
+                    <button class="time-option selected">5:00 p. m.</button>
+                    <button class="time-option">5:45 p. m.</button>
+                    <button class="time-option">6:30 p. m.</button>
+
+                </div>
+
+                <button class="booking-next" data-next="summary">
+                    Continuar
+                </button>
+
+            </section>
+
+
+            <!-- PASO 4: RESUMEN -->
+            <section class="booking-card summary-card">
+
+                <div class="progress">
+                    <span class="progress-step completed">✓</span>
+                    <i class="active"></i>
+                    <span class="progress-step completed">✓</span>
+                    <i class="active"></i>
+                    <span class="progress-step completed">✓</span>
+                    <i class="active"></i>
+                    <span class="progress-step active">4</span>
+                </div>
+
+                <h3 class="summary-title">Confirma tu reserva</h3>
+
+                <div class="summary-details">
+
+                    <div>
+                        <span>✂</span>
+                        <p>
+                            <small>Servicio</small>
+                            <strong id="summaryService">Corte clásico</strong>
+                        </p>
+                    </div>
+
+                    <div>
+                        <span>▦</span>
+                        <p>
+                            <small>Fecha</small>
+                            <strong id="summaryDate">Selecciona una fecha</strong>
+                        </p>
+                    </div>
+
+                    <div>
+                        <span>◷</span>
+                        <p>
+                            <small>Hora</small>
+                            <strong id="summaryTime">Selecciona una hora</strong>
+                        </p>
+                    </div>
+
+                    <div>
+                        <span>▱</span>
+                        <p>
+                            <small>Precio</small>
+                            <strong id="summaryPrice">S/ 20</strong>
+                        </p>
+                    </div>
+
+                </div>
+
+                <button class="whatsapp-button" id="whatsappButton">
+                    <span>◉</span>
+                    Continuar por WhatsApp
+                </button>
+
+                <p class="summary-note">
+                    Confirma tu cita con nuestro asistente virtual.
+                </p>
+
+            </section>
+
+
+            <!-- PRESENTACIÓN DEL BARBERO -->
+            <section class="barber-card">
+
+                <div class="barber-image">
+                    <img
+                        src="/cliente/img/barbero.png"
+                        alt="Álvaro - Barbero UrbanCut">
+                </div>
+
+                <div class="barber-info">
+
+                    <span class="barber-label">CONOCE A TU BARBERO</span>
+
+                    <h3>Álvaro</h3>
+
+                    <p>
+                        Cada corte es una oportunidad para destacar tu estilo.
+                        Me enfoco en brindarte una atención cercana y personalizada,
+                        cuidando cada detalle para que salgas satisfecho.
+                    </p>
+
+                    <div class="barber-features">
+                        <span>✂ Cortes modernos</span>
+                        <span>★ Atención personalizada</span>
+                        <span>✓ Cuidado en cada detalle</span>
+                    </div>
+
+                    <a href="#reservar" class="barber-button">
+                        RESERVAR MI CITA →
+                    </a>
+
+                </div>
+
+            </section>
+
+
+            <!-- UBICACIÓN DEL LOCAL -->
+            <section class="location-card">
+
+                <span class="location-label">VISÍTANOS</span>
+                <h3>Encuéntranos</h3>
+
+                <div class="location-image">
+                    <img
+                        src="/cliente/img/mapa.png"
+                        alt="Ubicación de UrbanCut en Google Maps">
+                </div>
+
+                <p class="location-address">
+                    Ruta C, Av. José Carlos Mariátegui 17,
+                    Villa El Salvador 15831
+                </p>
+
+                <a
+                    class="location-button"
+                    href="https://www.google.com/maps/search/?api=1&query=Ruta%20C%2C%20Av.%20Jose%20Carlos%20Mariategui%2017%2C%20Villa%20El%20Salvador%2015831"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Cómo llegar →
+                </a>
+
+            </section>
+
+        </aside>
+
+    </main>
+
+
+    <!-- FOOTER URBANCUT -->
+    <footer class="site-footer" id="contacto">
+
+        <div class="footer-container">
+
+            <!-- MARCA -->
+            <div class="footer-brand">
+
+                <a href="#inicio" class="footer-logo">
+                    <span class="footer-logo-icon">✂</span>
+
+                    <span>
+                        <strong>URBANCUT</strong>
+                        <small>BARBER STUDIO</small>
+                    </span>
+                </a>
+
+                <h3>Tu estilo, nuestra especialidad.</h3>
+
+                <p>
+                    Cortes modernos, clásicos y cuidado de barba.
+                    Tu imagen merece atención en cada detalle.
+                </p>
+
+            </div>
+
+
+            <!-- NAVEGACIÓN -->
+            <div class="footer-column">
+
+                <h4>NAVEGACIÓN</h4>
+
+                <a href="#inicio">⌂ &nbsp; Inicio</a>
+                <a href="#servicios">✂ &nbsp; Servicios</a>
+                <a href="#reservar">▦ &nbsp; Reservar</a>
+                <a href="#contacto">✉ &nbsp; Contacto</a>
+
+            </div>
+
+
+            <!-- UBICACIÓN -->
+            <div class="footer-column">
+
+                <h4>VISÍTANOS</h4>
+
+                <p>
+                    📍 Ruta C, Av. José Carlos Mariátegui 17,
+                    Villa El Salvador 15831
+                </p>
+
+                <p>🕒 Martes: Cerrado</p>
+
+                <a
+                    href="https://www.google.com/maps/search/?api=1&query=Ruta%20C%2C%20Av.%20Jose%20Carlos%20Mariategui%2017%2C%20Villa%20El%20Salvador%2015831"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Ver ubicación en Maps →
+                </a>
+
+            </div>
+
+
+            <!-- RESERVAS -->
+            <div class="footer-column footer-booking">
+
+                <h4>¿LISTO PARA TU CAMBIO?</h4>
+
+                <p>
+                    Elige el servicio que mejor se adapte a ti
+                    y reserva tu próxima cita.
+                </p>
+
+                <a href="#reservar" class="footer-whatsapp">
+                    ✂ &nbsp; Reservar mi cita →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- BARRA INFERIOR -->
+        <div class="footer-bottom">
+
+            <p>© 2026 UrbanCut. Todos los derechos reservados.</p>
+
+            <a href="#inicio">Volver arriba ↑</a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="/cliente/app.js"></script>
+
+</body>
+</html>
